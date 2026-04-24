@@ -3,87 +3,97 @@
     "change_language": "Сменить язык",
     "change_language_details": {
       "messages": {
-        "language_changed": "Язык успешно сменен"
+        "language_changed": "Язык успешно сменён"
       },
       "placeholder": "Выберите язык",
       "title": "Выберите язык"
     },
-    "debug_info": "Дебаг инфо",
+    "debug_info": "Отладочная информация",
     "debug_info_details": {
-      "copy_failed": "Ошибка при копировании дебаг информации",
+      "copy_failed": "Ошибка при копировании отладочной информации",
       "description": "При создании запроса в службу поддержки вставьте указанную ниже информацию:",
       "git": "Git",
-      "new_version_available": "Новая версия доступна:",
-      "title": "Дебаг информация",
+      "new_version_available": "Доступна новая версия:",
+      "title": "Отладочная информация",
       "user_agent": "UserAgent",
-      "version": "Версия"
+      "version": "Версия",
+      "send_test_notification": "Отправить тестовое уведомление",
+      "test_notification_sent": "Тестовое уведомление отправлено",
+      "test_notification_failed": "Не удалось отправить тестовое уведомление"
     },
     "download_app": "Скачать приложение",
     "download_app_details": {
-      "download_as_pwa": "Вы можете установить SplitPro как PWA на свой рабочий стол.",
-      "title": "Загрузить приложение",
+      "download_as_pwa": "Вы можете установить SplitPro как PWA на главный экран.",
+      "title": "Скачать приложение",
       "using_android": "Если вы используете Android, посмотрите это",
       "using_ios": "Если вы используете iOS, посмотрите это",
       "video": "видео"
     },
     "download_splitpro_data": "Скачать данные SplitPro",
     "edit_name": {
+      "apply_avatar": "Применить аватар",
+      "avatar_label": "Фото профиля",
+      "avatar_preview": "Предпросмотр аватара",
       "placeholder": "Введите имя",
-      "title": "Изменить имя"
+      "remove_avatar": "Удалить аватар",
+      "select_avatar": "Выбрать фото",
+      "zoom": "Масштаб",
+      "title": "Редактировать данные"
     },
     "follow_on_x": "Следите за нами в X",
     "import_from_splitwise": "Импортировать из Splitwise",
     "import_from_splitwise_details": {
-      "choose_file": "Выберите файл",
+      "choose_file": "Выбрать файл",
       "export_splitwise_data_button": "Экспорт данных Splitwise",
-      "follow_to_export_splitwise_data": "Пройдите по ссылке для экспорта данных Splitwise",
+      "follow_to_export_splitwise_data": "Перейдите по ссылке для экспорта данных из Splitwise",
       "messages": {
-        "import_success": "Успешно импортировано"
+        "import_success": "Импорт выполнен успешно"
       },
       "no_file_chosen": "Файл не выбран",
-      "note": "Примечание: В настоящее время поддерживается только импорт друзей и групп. Импорт транзакций не работает. Мы работаем над этим."
+      "note": "Примечание: в данный момент поддерживается только импорт друзей и групп. Транзакции не импортируются. Мы работаем над этим."
     },
     "logout": "Выйти",
     "messages": {
-      "submit_error": "Ошибка при отправке фидбэка",
-      "submit_success": "Фидбэк отправлен"
+      "submit_error": "Не удалось обновить данные",
+      "submit_success": "Данные обновлены"
     },
     "notifications": {
-      "disable_notification": "Отключить уведомление",
-      "enable_notification": "Включить уведомление",
+      "disable_notification": "Отключить уведомления",
+      "enable_notification": "Включить уведомления",
       "messages": {
-        "notification_granted": "Теперь вы будете получать уведомления"
+        "notification_granted": "Вы будете получать уведомления"
       }
     },
-    "star_on_github": "Оцените нас на GitHub",
-    "submit_feedback": "Отправить фидбэк",
+    "star_on_github": "Поставить звезду на GitHub",
+    "submit_feedback": "Оставить отзыв",
     "submit_feedback_details": {
-      "placeholder": "Введите свой фидбэк",
-      "title": "Отправить фидбэк"
+      "placeholder": "Введите ваш отзыв",
+      "title": "Оставить отзыв"
     },
-    "support_us": "Поддержите нас",
+    "support_us": "Поддержать нас",
     "title": "Аккаунт",
-    "write_review": "Оставить отзыв"
+    "write_review": "Написать отзыв"
   },
   "actions": {
-    "add_expense": "Добавить трату",
+    "add_expense": "Добавить расход",
     "back": "Назад",
-    "cancel": "Отменить",
+    "cancel": "Отмена",
     "close": "Закрыть",
     "confirm": "Подтвердить",
     "connect": "Подключить",
-    "copy": "Скопировать",
+    "copy": "Копировать",
     "create": "Создать",
-    "edit_expense": "Редактировать трату",
+    "edit_expense": "Редактировать расход",
     "export": "Экспорт",
+    "fetch": "Получить",
     "import": "Импорт",
     "invite": "Пригласить",
     "leave": "Покинуть",
-    "next": "Следующая",
+    "next": "Далее",
     "reconnect": "Переподключить",
     "save": "Сохранить",
     "settle_up": "Рассчитаться",
-    "submit": "Утвердить"
+    "submit": "Отправить"
   },
   "actors": {
     "all": "Все",
@@ -92,39 +102,340 @@
     "members": "Участники",
     "owner": "Владелец",
     "you": "Вы",
-    "you_accusativus": "Вы",
-    "you_dativus": "Вы"
+    "you_accusativus": "Вас",
+    "you_dativus": "Вам"
   },
   "auth": {
     "continue_with": "Продолжить с {{provider}}",
-    "email_placeholder": "Введите свой имейл",
+    "email_placeholder": "Введите email",
     "no_providers_configured": "Провайдеры аутентификации не настроены",
-    "no_providers_instructions": "Пожалуйста, настройте хотя бы одного провайдера аутентификации для входа в систему. Смотрите",
-    "otp_sent": "Мы отправили вам электронное письмо с одноразовым паролем (OTP). Пожалуйста, проверьте свою почту и перейдите по ссылке в письме, чтобы войти.",
-    "send_magic_link": "Отправить волшебную ссылку",
-    "sending": "Отправляем...",
+    "no_providers_instructions": "Пожалуйста, настройте хотя бы одного провайдера для входа. Смотрите",
+    "otp_sent": "Мы отправили письмо с кодом. Проверьте входящие и перейдите по ссылке для входа.",
+    "send_magic_link": "Отправить magic link",
+    "sending": "Отправка...",
     "setup_instructions": "Инструкции по настройке Docker",
-    "trouble_logging_in": "Проблемы со входом? Свяжитесь"
+    "trouble_logging_in": "Проблемы со входом? Свяжитесь с"
   },
   "currency_conversion": {
     "amount_to_receive": "Сумма к получению",
     "description": "Конвертировать сумму в другую валюту.",
-    "exchange_rate": "Курс конвертации",
+    "exchange_rate": "Курс обмена",
     "fetching_rate": "Получение курса...",
     "rate": "Курс",
-    "success_toast": "Конвертация валюты успешно выполнена",
+    "success_toast": "Конвертация валюты настроена успешно",
     "title": "Конвертация валюты"
   },
   "errors": {
-    "currency_conversion_error": "Ошибка во время настройка конвертации валюты",
-    "email_invalid": "Адрес электронной почты недействителен. Пожалуйста, попробуйте войти в систему еще раз.",
-    "email_required": "Требуется имейл",
+    "currency_conversion_error": "Ошибка при настройке конвертации валюты",
+    "email_invalid": "Неверный email, попробуйте войти снова.",
+    "no_providers": "Ошибка при получении провайдеров аутентификации. Проверьте логи сервера.",
+    "email_required": "Email обязателен",
     "feedback_min_length": "Отзыв должен содержать не менее 10 символов",
-    "feedback_required": "Требуется отзыв",
+    "feedback_required": "Отзыв обязателен",
     "group_name_update_failed": "Ошибка при обновлении названия группы",
-    "import_failed": "Ошибка при импорте файла",
-    "invalid_currency_code": "Неправильный код валюты {{code}}",
-    "language_change_failed": "Ошибка смены языка",
-    "no_providers": "Ошибка при получении данных о провадерах аутентификации. Пожалуйста, проверьте логи бэкэнда."
+    "import_failed": "Ошибка импорта файла",
+    "invalid_currency_code": "Неверный код валюты {{code}}",
+    "language_change_failed": "Ошибка при смене языка",
+    "less_than": "Файл должен быть менее {{size}} МБ",
+    "image_compression_failed": "Сжатие изображения не удалось, загружаем оригинальный файл",
+    "name_required": "Имя обязательно",
+    "notification_not_supported": "Уведомления не поддерживаются",
+    "otp_invalid": "Неверный код",
+    "otp_required": "Код обязателен",
+    "request_error": "Ошибка запроса уведомления",
+    "saving_expense": "Ошибка при сохранении расхода",
+    "setting_update_failed": "Не удалось обновить настройку",
+    "signin_error": "Произошла ошибка при входе: ",
+    "signup_disabled": "Регистрация новых аккаунтов отключена на этом сервере",
+    "something_went_wrong": "Что-то пошло не так",
+    "subscribe_error": "Не удалось подписаться на уведомления",
+    "unsubscribe_error": "Ошибка при отписке от уведомлений",
+    "upload_failed": "Не удалось загрузить файл",
+    "uploading_error": "Ошибка при загрузке файла",
+    "valid_email": "Введите корректный email",
+    "group_balances_malformed": "Данные о балансах группы повреждены, сообщите об ошибке или пересчитайте балансы.",
+    "currency_conversion_malformed": "Данные конвертации валюты повреждены",
+    "invalid_cron_expression": "Неверное cron-выражение",
+    "currency_conversion_failed": "Не удалось конвертировать валюты",
+    "recurrence_delete_failed": "Не удалось удалить повторение",
+    "recurrence_update_failed": "Не удалось обновить повторение"
+  },
+  "bank_transactions": {
+    "choose_bank_provider": "Выберите банк",
+    "select_bank_provider": "Выберите банк",
+    "search_bank": "Поиск банка",
+    "no_bank_providers_found": "Банки не найдены",
+    "to_bank": "в банк",
+    "plaid": {
+      "bank_connected_successfully": "Банк успешно подключён",
+      "bank_connection_failed": "Не удалось подключить банк",
+      "bank_connection_cancelled": "Подключение банка отменено"
+    }
+  },
+  "expense_details": {
+    "add_expense": "Добавить расход",
+    "add_expense_details": {
+      "add_new_expense": "Добавить новый расход",
+      "amount_placeholder": "Введите сумму",
+      "description_placeholder": "Введите описание",
+      "pick_a_date": "Выбрать дату",
+      "select_user_or_group": {
+        "add_to_split_pro": "Добавить в Split Pro",
+        "note": "Примечание: отправка приглашений временно отключена из-за спама",
+        "only_one_group_time": "Можно выбрать только одну группу за раз",
+        "send_invite": "Пригласить пользователя",
+        "warning": "Внимание: не используйте приглашения на недействительные email. Используйте «Добавить в Split Pro». Аккаунт будет заблокирован при злоупотреблении."
+      },
+      "split_type_section": {
+        "split_equally": "разделить поровну",
+        "split_unequally": "разделить неравномерно",
+        "types": {
+          "adjustment": {
+            "remaining_to_split_equally": "Остаток для равного распределения",
+            "title": "Корректировка"
+          },
+          "equal": {
+            "per_person": "на человека",
+            "title": "Поровну"
+          },
+          "exact": {
+            "remaining": "Остаток",
+            "title": "Точные суммы"
+          },
+          "percentage": {
+            "remaining": "Остаток",
+            "title": "Проценты"
+          },
+          "share": {
+            "shares": "Доля(и)",
+            "title": "Доли",
+            "total_shares": "Всего долей"
+          }
+        }
+      },
+      "sponsor_us": "Поддержать нас",
+      "upload_file": {
+        "messages": {
+          "upload_success": "Файл успешно загружен"
+        }
+      },
+      "user_input": {
+        "add_more_friends": "Поиск друзей, групп или добавление email",
+        "cannot_change_group": "Нельзя сменить группу при редактировании",
+        "remove_group": "Нажмите Delete для удаления группы",
+        "search_friends": "Поиск друзей, групп или добавление email"
+      }
+    },
+    "balance_list": {
+      "are_settled_up": "рассчитались",
+      "is_settled_up": "рассчитался",
+      "press_balance_info": "Нажмите на баланс для начала расчёта"
+    },
+    "delete_expense_details": {
+      "text": "Это действие нельзя отменить. Расход будет удалён навсегда.",
+      "title": "Вы абсолютно уверены?"
+    },
+    "multiple_transactions": {
+      "title": "Добавить несколько транзакций",
+      "description": "Вы выбрали несколько транзакций. Добавить все вместе с текущими настройками или настроить каждую отдельно?",
+      "add_all": "Добавить все",
+      "add_one_by_one": "Добавлять по одной"
+    },
+    "title": "Добавить расход",
+    "title_mobile": "Добавить",
+    "clear": "Очистить",
+    "bank_transactions": "Банковские транзакции",
+    "submit_all": "Отправить все",
+    "pending": "В ожидании",
+    "no_transactions_yet": "Транзакций пока нет",
+    "already_added": "Уже добавлено"
+  },
+  "group_details": {
+    "add_members": "Добавить участников",
+    "copied": "Скопировано",
+    "create_group": {
+      "group_name_placeholder": "Название группы",
+      "title": "Создать группу"
+    },
+    "group_info": {
+      "actions": "Действия",
+      "archive_group": "Архивировать группу",
+      "configure_default_split": "Настроить разделение по умолчанию",
+      "default_split": "Разделение по умолчанию",
+      "edit_group": "Редактировать группу",
+      "archive_group_details": {
+        "can_archive": "Группа будет заархивирована и скрыта из основного списка. Вы сможете открыть её позже.",
+        "cant_archive": "Нельзя архивировать группу с непогашенными балансами. Сначала все балансы должны быть погашены.",
+        "title": "Вы уверены, что хотите архивировать группу?"
+      },
+      "archived": "Архивировано",
+      "delete_group": "Удалить группу",
+      "delete_group_details": {
+        "can_delete": "Это действие нельзя отменить",
+        "cant_delete": "Нельзя удалить группу, пока все участники не рассчитаются",
+        "title": "Вы абсолютно уверены?"
+      },
+      "group_created": "Группа создана",
+      "leave_group": "Покинуть группу",
+      "leave_group_details": {
+        "can_leave": "Это действие нельзя отменить",
+        "cant_leave": "Нельзя покинуть группу, пока не погашен ваш баланс",
+        "title": "Вы абсолютно уверены?"
+      },
+      "members": "Участники",
+      "recalculate_balances": "Пересчитать балансы",
+      "recalculate_balances_details": {
+        "description": "Если балансы не совпадают с расходами, вы можете пересчитать их. Это может занять время при большом количестве расходов. Балансы за пределами группы не будут затронуты.",
+        "title": "Вы уверены?"
+      },
+      "remove_member_details": {
+        "can_remove": "Вы собираетесь удалить этого участника из группы",
+        "cant_remove": "Нельзя удалить участника, пока не погашен его баланс",
+        "title": "Вы абсолютно уверены?"
+      },
+      "simplify_debts": "Упростить долги",
+      "title": "Информация о группе"
+    },
+    "group_statistics": {
+      "first_expense": "Первый расход",
+      "title": "Статистика группы",
+      "total_expenses": "Всего расходов"
+    },
+    "messages": {
+      "default_split_cleared": "Разделение по умолчанию сброшено",
+      "default_split_updated": "Разделение по умолчанию обновлено",
+      "balances_recalculated": "Балансы успешно пересчитаны",
+      "group_archived": "Группа успешно заархивирована",
+      "group_name_updated": "Данные группы обновлены"
+    },
+    "no_members": {
+      "add_members": "Добавить участников",
+      "add_members_details": {
+        "add_to_split_pro": "Добавить в Split Pro",
+        "note": "Примечание: отправка email-приглашений отключена",
+        "placeholder": "Введите имя или email",
+        "send_invite": "Пригласить пользователя",
+        "title": "Добавить участников",
+        "warning": "Внимание: не используйте приглашения на недействительные email. Используйте «Добавить в Split Pro». Аккаунт будет заблокирован при злоупотреблении."
+      },
+      "invite_link": "Ссылка-приглашение",
+      "no_members": "В группе пока нет участников."
+    },
+    "tabs": {
+      "balances": "Балансы",
+      "expenses": "Расходы"
+    },
+    "title": "Непогашенные балансы группы"
+  },
+  "invite_message": {
+    "in_splitpro": "в Splitpro",
+    "join_to": "Присоединиться к",
+    "text": "Присоединитесь к группе, чтобы добавлять расходы, управлять ими и отслеживать балансы"
+  },
+  "meta": {
+    "application_name": "SplitPro",
+    "description": "Бесплатный учёт совместных расходов",
+    "title": "SplitPro: Бесплатный учёт совместных расходов"
+  },
+  "balances": {
+    "user_preferences": {
+      "title": "Настройки"
+    },
+    "default_split": {
+      "cleared": "Разделение по умолчанию сброшено",
+      "configure": "Разделение по умолчанию",
+      "updated": "Разделение по умолчанию обновлено"
+    }
+  },
+  "navigation": {
+    "account": "Аккаунт",
+    "activity": "Активность",
+    "add": "Добавить",
+    "add_expense": "Добавить расход",
+    "recurring": "Регулярные",
+    "balances": "Балансы",
+    "groups": "Группы"
+  },
+  "recurrence": {
+    "title": "Повторение",
+    "description": "Настройте автоматическое повторение для этого расхода.",
+    "cron_expression": "Cron-выражение",
+    "time_of_day": "Время суток",
+    "days_of_week": "Дни недели",
+    "days_of_month": "Дни месяца",
+    "months": "Месяцы",
+    "last_day": "Последний день",
+    "never": "Расписание не настроено",
+    "empty": "Регулярных расходов пока нет",
+    "recurring": "Регулярный",
+    "expense_for_the_amount_of": "Расход {{name}} на сумму {{amount}} {{currency}}",
+    "delete_title": "Удалить повторение",
+    "delete_description": "Будущие расходы создаваться не будут. Уже созданные расходы удалены не будут.",
+    "edit_title": "Редактировать повторение",
+    "edit_description": "Расписание будущих расходов изменится. Существующие расходы изменены не будут.",
+    "schedule_type": {
+      "never": "Никогда",
+      "custom": "Произвольно",
+      "day": "Ежедневно",
+      "month": "Ежемесячно",
+      "week": "Еженедельно",
+      "year": "Ежегодно"
+    },
+    "edit_confirmation_title": "Редактировать регулярный расход",
+    "template_edit_warning": "Это шаблон регулярного расхода. Изменения применятся ко всем будущим регулярным расходам.",
+    "derived_edit_warning": "Этот расход является частью повторения. Изменения затронут только этот расход.",
+    "template_delete_warning": "Это шаблон регулярного расхода. Его удаление остановит все будущие регулярные расходы.",
+    "derived_delete_warning": "Этот расход является частью повторения. Будет удалён только этот расход. Будущие регулярные расходы продолжатся.",
+    "view_recurring_page": "Открыть страницу регулярных расходов"
+  },
+  "ui": {
+    "added_by": "Добавлено",
+    "and": "и",
+    "balance": "баланс",
+    "balances": "балансы",
+    "delete": "Удалить",
+    "deleted_by": "Удалено",
+    "edited_by": "Изменено",
+    "expense": {
+      "for": "за",
+      "from": "от",
+      "paid_by": "Оплатил",
+      "received_by": "Получил",
+      "to": "для",
+      "user": {
+        "deleted": "удалил",
+        "get": "получает",
+        "lent": "одолжил",
+        "owe": "должен",
+        "paid": "оплатил",
+        "pay": "платит",
+        "received": "получил"
+      },
+      "you": {
+        "deleted": "удалили",
+        "get": "получаете",
+        "lent": "одолжили",
+        "owe": "должны",
+        "paid": "оплатили",
+        "pay": "платите",
+        "received": "получили"
+      }
+    },
+    "expense_details": "Детали расхода",
+    "no_activity": "Активности пока нет",
+    "not_involved": "Не участвует",
+    "on": "в",
+    "or": "или",
+    "outstanding_balances": "Непогашенные балансы",
+    "total_balance": "Общий баланс",
+    "select_currency": "Выберите валюту",
+    "select_balance": "Выберите баланс",
+    "settle_up_name": "Рассчитаться",
+    "settled_up": "Рассчитались",
+    "settlement": "Расчёт",
+    "share_text": "Попробуй SplitPro — бесплатную альтернативу Splitwise с открытым исходным кодом",
+    "show_all_currencies": "Показать все валюты",
+    "today": "Сегодня",
+    "in_group": "В группе"
   }
 }

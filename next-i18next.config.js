@@ -17,6 +17,7 @@ const config = {
       'es-MX',
       'es-AR',
       'hu',
+      'ru',
     ],
     localeDetection: false,
   },

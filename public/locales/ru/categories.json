@@ -1,1 +1,86 @@
-{}
+{
+  "categories_list": {
+    "entertainment": {
+      "items": {
+        "games": "Игры",
+        "movies": "Кино",
+        "music": "Музыка",
+        "other": "Развлечения",
+        "sports": "Спорт"
+      },
+      "name": "Развлечения"
+    },
+    "food": {
+      "items": {
+        "diningOut": "Рестораны",
+        "groceries": "Продукты",
+        "liquor": "Алкоголь",
+        "other": "Еда и напитки"
+      },
+      "name": "Еда и напитки"
+    },
+    "general": {
+      "items": {
+        "general": "Общее",
+        "other": "Общее"
+      },
+      "name": "Общее"
+    },
+    "home": {
+      "items": {
+        "electronics": "Электроника",
+        "furniture": "Мебель",
+        "maintenance": "Обслуживание",
+        "mortgage": "Ипотека",
+        "other": "Дом",
+        "pets": "Животные",
+        "rent": "Аренда",
+        "services": "Услуги",
+        "supplies": "Товары для дома"
+      },
+      "name": "Дом"
+    },
+    "life": {
+      "items": {
+        "childcare": "Дети",
+        "clothing": "Одежда",
+        "education": "Образование",
+        "gifts": "Подарки",
+        "insurance": "Страхование",
+        "medical": "Медицина",
+        "other": "Личное",
+        "taxes": "Налоги"
+      },
+      "name": "Личное"
+    },
+    "travel": {
+      "items": {
+        "bicycle": "Велосипед",
+        "bus": "Автобус",
+        "car": "Автомобиль",
+        "fuel": "Топливо",
+        "hotel": "Отель",
+        "other": "Путешествия",
+        "parking": "Парковка",
+        "plane": "Самолёт",
+        "taxi": "Такси",
+        "train": "Поезд"
+      },
+      "name": "Путешествия"
+    },
+    "utilities": {
+      "items": {
+        "cleaning": "Уборка",
+        "electricity": "Электричество",
+        "gas": "Газ",
+        "internet": "Интернет",
+        "other": "Коммунальные",
+        "phone": "Телефон",
+        "trash": "Мусор",
+        "water": "Вода"
+      },
+      "name": "Коммунальные"
+    }
+  },
+  "title": "Категории"
+}

@@ -18,4 +18,5 @@ export const getSupportedLanguages = (): SupportedLanguage[] =>
     { code: 'es-AR', name: 'Español (Argentina)' },
     { code: 'sv', name: 'Svenska' },
     { code: 'hu', name: 'Magyar' },
+    { code: 'ru', name: 'Русский' },
   ].sort((a, b) => a.name.localeCompare(b.name));
